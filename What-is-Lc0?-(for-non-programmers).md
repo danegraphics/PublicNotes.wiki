@@ -42,7 +42,7 @@ J nets are trained on these games.
 
 The J nets have different network sizes and different training parameters from the T nets, which can sometimes make them stronger than the T nets in some ways.
 
-There are many J nets, each of different sizes and different parameters. Here is a summary, but for the full description of each, head to [this page](https://github.com/jhorthos/lczero-training/wiki/Leela-Training).
+There are many J nets, each of different sizes and different parameters. (This is a summary, but for the full description of each, head to [this page](https://github.com/jhorthos/lczero-training/wiki/Leela-Training)).
 
 **J13** nets are trained on T40 games.
 
