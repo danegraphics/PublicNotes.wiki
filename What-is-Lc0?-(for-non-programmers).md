@@ -2,7 +2,7 @@ Lc0 is often referred to as a chess engine, however, Lc0 is more like a chess en
 Lc0 needs a *neural network* in order to play, just as a car requires a driver, or a mech requires a pilot.
 
 The brains of Lc0, the true *player* of the engine, is the neural network that it uses.
-Lc0 will give the possible moves (the resulting positions) to the network, and the network will evaluate how good the positions are and determine which positions/moves are most likely to result in victory or at least a draw.
+Lc0 will give the possible moves (the resulting positions) to the network, and the network will evaluate how good the positions are and determine which positions/moves are most likely to result in victory or at least a draw, and then tell Lc0 what move is the best.
 
 In other words, Lc0 is a robot body with eyes to see the pieces and hands to move them, and the neural network is the brain of the robot that chooses the best move.
 
