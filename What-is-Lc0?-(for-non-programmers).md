@@ -21,7 +21,7 @@ After finishing a set of those games, a new network is created by adjusting the 
 
 There are different generations of T nets. 
 
-The current (Dec 6,'19) generation that is being trained is called **T60**.
+The current (Dec 6, '19) generation that is being trained is called **T60**.
 
 The previous generation, that is no longer being trained, is called **T40**.
 
